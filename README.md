@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Julian 👋
+Applied Physics BS graduate from CCNY | Computational Modeling | Astrophysics | Experimental Physics
 
-<!--
-**jagar92/jagar92** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🔭 What I'm working on
+- Data modeling and simulation in Python
+- Astrophysics analysis (spectra, stellar classification)
+- Experimental data processing
 
-Here are some ideas to get you started:
+## 🧰 Tools & Skills
+Python • NumPy • SciPy • Pandas • Matplotlib • Jupyter • LaTeX • Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Featured Projects
+(links to your pinned repos)
+
+## 📫 Contact
+LinkedIn:  https://www.linkedin.com/in/juliangar/
+Email: julian.garcia2014@gmail.com
