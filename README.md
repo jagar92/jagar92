@@ -2,7 +2,6 @@
 
 **B.S. in Applied Physics · The City College of New York**
 
-I use Python and Arduino to study motion, from the path of a spacecraft around the Moon to the oscillations of a cocktail shaker. I’m especially interested in how much we can learn from a signal when the sampling rate, noise, and measurement geometry limit what we see.
 
 ## [Artemis II · A lunar flyby in three dimensions](https://github.com/jagar92/Artemis-II)
 
